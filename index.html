@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>PostgreSQL backfill recovery</title>
+  <link rel="stylesheet" href="report.css">
+  <script src="evidence/result.js" defer></script>
+  <script src="report.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <span class="site-mark"><span aria-hidden="true" class="icon"><i></i><i></i><i></i></span> Migration review</span>
+      <span class="source-tag">Fictional wholesale data</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="header">
+      <div>
+        <p class="eyebrow" id="runtime"></p>
+        <h1>Backfill recovery</h1>
+        <p class="intro">A database session stopped mid-batch. Recovery resumed from the committed checkpoint and preserved the writes made during the backfill.</p>
+      </div>
+      <span id="status" class="status">Reading evidence</span>
+    </div>
+    <p id="data-error" role="alert" hidden></p>
+
+    <section class="metrics" id="metrics" aria-label="Verified result"></section>
+
+    <div class="columns">
+      <section class="panel timeline" aria-labelledby="timeline-title">
+        <div class="panel-head">
+          <div><h2 id="timeline-title">Recovery timeline</h2><p>Select a step to inspect its recorded state.</p></div>
+          <span class="chip" id="elapsed"></span>
+        </div>
+        <div id="steps" class="steps"></div>
+        <div id="step-detail" class="detail" aria-live="polite"></div>
+      </section>
+
+      <section class="panel controls" aria-labelledby="controls-title">
+        <div class="panel-head"><div><h2 id="controls-title">Failure controls</h2><p>Checks that would block a bad recovery.</p></div></div>
+        <div id="test-controls" class="test-controls"></div>
+      </section>
+    </div>
+    <footer class="footer"><span id="isolation"></span><a href="evidence/result.json">Read full evidence</a></footer>
+  </main>
+</body>
+</html>

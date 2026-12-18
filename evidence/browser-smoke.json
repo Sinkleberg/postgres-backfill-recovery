@@ -1,0 +1,36 @@
+{
+  "browser": "Chromium 160.0.8195.19",
+  "runtime": "v24.22.1",
+  "context": "file:// offline --disable-gpu",
+  "desktop": {
+    "width": 1440,
+    "height": 900,
+    "contentWidth": 1440,
+    "metricColumns": 4
+  },
+  "mobile": {
+    "width": 390,
+    "height": 844,
+    "contentWidth": 390,
+    "metricColumns": 2
+  },
+  "checks": [
+    "desktop layout",
+    "title",
+    "verified status",
+    "real receipt KPIs",
+    "visible fictional label",
+    "five timeline steps",
+    "default rollback stage marked",
+    "rollback detail explains 3 app-owned amounts",
+    "same-total control names both keys",
+    "structured evidence available offline",
+    "keyboard timeline selection",
+    "lost checkpoint detail",
+    "replay shows zero extra writes",
+    "mobile layout without horizontal overflow",
+    "mobile timeline details",
+    "no requests outside local files",
+    "no browser warnings or errors"
+  ]
+}

@@ -1,0 +1,25 @@
+account_key,order_key,kind,legacy_total,note
+0001,000101,sale,198.40,Fulfillment totes
+0001,000102,sale,1320.01,Cross-dock shelving
+0001,000103,credit,-42.35,Returned inserts
+0001,000104,sale,650.80,Shipping carts
+0001,000105,sale,787.14,Bench supply kits
+0001,000106,credit,-199.70,Incorrect brackets
+0001,000107,sale,985.23,Packaging rolls
+0001,000108,sale,420.50,Survey boards
+0002,000201,sale,743.88,Floor liners
+0002,000202,credit,-18.28,Returned dividers
+0002,000203,sale,93.85,Steel fasteners
+0002,000204,sale,504.20,Bin racks
+0002,000205,sale,879.99,Shop organizers
+0002,000206,credit,-65.90,Returned tool boxes
+0002,000207,sale,20.00,Label guides
+0002,000208,sale,609.41,Assembly stands
+0003,000301,sale,313.52,Packaging frames
+0003,000302,credit,-123.04,Short shipment
+0003,000303,sale,918.00,Mixing paddles
+0003,000304,sale,776.60,Measuring guides
+0003,000305,credit,-90.71,Returned label stock
+0003,000306,sale,231.77,Warehouse inserts
+0003,000307,sale,637.80,Tote spacers
+0003,000308,sale,510.40,Cable trays
