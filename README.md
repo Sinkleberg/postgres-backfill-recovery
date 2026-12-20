@@ -1,5 +1,7 @@
 # PostgreSQL backfill recovery
 
+![A transaction track shows a fictional PostgreSQL backfill resuming from checkpoint six after an interrupted batch.](evidence/cover.png)
+
 [Open the offline report](index.html) · [View the high-resolution screenshot](evidence/recovery.png) · [Inspect the measured run](evidence/result.json)
 
 This local PostgreSQL 17.11 demonstration backfills a signed cent amount on fictional wholesale sales and credits. It keeps leading-zero account and order keys, journals migration-owned changes, and handles application writes during the backfill.
